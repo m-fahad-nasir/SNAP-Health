@@ -1,0 +1,32 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Data, weights and generated outputs (the dataset and weights are distributed separately)
+data/*
+!data/README.md
+!data/ground_truth_profiles.csv
+weights/
+outputs/
+runs/
+*.pt
+*.onnx
+*.mp4
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

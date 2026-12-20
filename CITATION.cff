@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or the dataset, please cite the article below."
+title: "SNAP-Health: Smart and Fast AI-based Scouting Plant Health"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Nasir
+    given-names: Muhammad Fahad
+    affiliation: Khalifa University of Science and Technology
+  - family-names: Rehman
+    given-names: Mobeen Ur
+    affiliation: United Arab Emirates University
+  - family-names: Shafay
+    given-names: Muhammad
+    affiliation: Khalifa University of Science and Technology
+  - family-names: Abdulrahman
+    given-names: Yusra
+    affiliation: Khalifa University of Science and Technology
+preferred-citation:
+  type: article
+  title: "SNAP-Health: Video-Based Tomato Plant Disease Analysis Using Optical Flow Guided Sampling and Vision-Language Models"
+  journal: "Computers and Electronics in Agriculture"
+  year: 2026
+  authors:
+    - family-names: Nasir
+      given-names: Muhammad Fahad
+    - family-names: Rehman
+      given-names: Mobeen Ur
+    - family-names: Shafay
+      given-names: Muhammad
+    - family-names: Abdulrahman
+      given-names: Yusra
+  # doi: 10.xxxx/xxxxx

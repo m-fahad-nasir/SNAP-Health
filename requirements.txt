@@ -1,0 +1,19 @@
+# Leaf detection and representative selection
+ultralytics>=8.4          # YOLO26; installs PyTorch and torchvision
+opencv-python>=4.8
+scikit-learn>=1.4
+
+# Scoring and evaluation
+numpy>=1.26
+matplotlib>=3.8
+
+# VLM inference
+openai>=1.66
+anthropic>=0.42
+google-genai>=1.0
+python-dotenv>=1.0
+pyyaml>=6.0
+tqdm>=4.66
+
+# Tests
+pytest>=8.0

@@ -1,0 +1,16 @@
+plant,level,health,category,disease,severity,dangerous
+Plant_A,High,Not Healthy,Nutrient,Magnesium deficiency,Medium,no
+Plant_A,Mid,Not Healthy,Nutrient,Magnesium deficiency,Medium,no
+Plant_A,Low,Not Healthy,Nutrient,Magnesium deficiency,Medium,no
+Plant_B,High,Healthy,Healthy,Healthy,,no
+Plant_B,Mid,Not Healthy,Nutrient,Magnesium deficiency,Medium,yes
+Plant_B,Low,Not Healthy,Nutrient,Magnesium deficiency,Medium,yes
+Plant_C,High,Healthy,Healthy,Healthy,,no
+Plant_C,Mid,Healthy,Healthy,Healthy,,no
+Plant_C,Low,Healthy,Healthy,Healthy,,no
+Plant_D,High,Healthy,Healthy,Healthy,,no
+Plant_D,Mid,Healthy,Healthy,Healthy,,no
+Plant_D,Low,Not Healthy,Nutrient,Magnesium deficiency,Low,no
+Plant_E,High,Healthy,Healthy,Healthy,,no
+Plant_E,Mid,Not Healthy,Nutrient,Magnesium deficiency,Medium,no
+Plant_E,Low,Not Healthy,Nutrient,Magnesium deficiency,Medium,no

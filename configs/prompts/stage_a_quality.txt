@@ -1,0 +1,6 @@
+Is this Image Usable. Check the Following:
+Image must have Leaf Occupying Maximum Space
+Is Leaf Heavily Occluded?
+Is Leaf Surface Visible?
+If Leaf is unclear, or occluded or Surface not visible say No. If all 3 are ok say yes.
+Response Format is <Yes> or <No>

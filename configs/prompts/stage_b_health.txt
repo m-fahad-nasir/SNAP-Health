@@ -1,0 +1,12 @@
+Determine the condition of the primary leaf in focus.
+Tasks:
+Is Leaf Healthy or Not Healthy.
+If Not Healthy, Determine the most likely specific disease or disorder.
+Assess severity on this scale only: Low, Medium, High.
+Provide concise reasoning based only on visible symptoms in the image.
+
+Return your answer in exactly this format:
+Plant Health Status: <Healthy or Not Healthy>
+Disease: <specific disease/disorder name, or "Uncertain">
+Severity: <Low, Medium, High, or Uncertain>
+Reasoning: <concise symptom-based explanation>

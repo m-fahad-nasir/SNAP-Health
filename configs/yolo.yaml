@@ -1,0 +1,12 @@
+# Leaf detector training (scripts/01_train_detector.py).
+# Values not listed here use the Ultralytics defaults.
+
+model: yolo26l.pt                    # any Ultralytics YOLO or RT-DETR checkpoint, e.g. yolo11m.pt, rtdetr-l.pt
+data: data/leaf_detection/data.yaml
+epochs: 100
+imgsz: 640
+batch: 16
+device: 0                            # GPU index, or "cpu"
+seed: 0
+project: outputs/detection
+name: yolo26l_leaf
