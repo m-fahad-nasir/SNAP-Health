@@ -10,8 +10,8 @@
 <div align="center">
   <a href="https://scholar.google.com/citations?user=g9gcbl0AAAAJ&hl=en&oi=ao">Muhammad Fahad Nasir</a> &nbsp;•&nbsp;
   <a href="https://scholar.google.com/citations?hl=en&user=fZkn9poAAAAJ">Mobeen Ur Rehman</a> &nbsp;•&nbsp;
-  <a href="https://scholar.google.com/citations?hl=en&user=fZkn9poAAAAJ">Muhammad Shafay</a> &nbsp;•&nbsp;
-  <a href="https://scholar.google.com/citations?user=bCC3kdUAAAAJ&hl=en">Yusra Abdulrahman</a> &nbsp;•&nbsp;
+  <a href="https://scholar.google.com/citations?hl=en&user=4Y2nHcsAAAAJ">Muhammad Shafay</a> &nbsp;•&nbsp;
+  <a href="https://scholar.google.com/citations?hl=en&user=1EUcNecAAAAJ">Yusra Abdulrahman
 </div>
 
 <p align="center">
